@@ -1,0 +1,12 @@
+{
+  "title": "ShardCloud Template — Discord Bot Sorteio",
+  "ref": "main",
+  "items": [
+    { "file": "01-introducao.md", "label": "Introdução" },
+    { "file": "02-configuracao.md", "label": "Configuração" },
+    { "file": "03-comandos.md", "label": "Comandos" },
+    { "file": "04-funcionalidades.md", "label": "Funcionalidades" },
+    { "file": "05-persistencia.md", "label": "Persistência de Dados" },
+    { "file": "06-deploy.md", "label": "Deploy" }
+  ]
+}
